@@ -25,4 +25,4 @@ data:
   brightness: 51
 ```
 
-Les deux premières couleurs sont les teintes observées sur la pochette en lecture au moment de la conception; la troisième est illustrative seulement. Les tests utilisent Core 2026.12.2 isolé, des états source simulés et un échange UDP sur la boucle locale, sans contacter les plafonniers.
+Les couleurs de cet exemple sont illustratives. Pour les évolutions prévues — palettes par segment de l’anneau et du panneau, puis configuration graphique — voir la [roadmap](PLAN.md). Les tests utilisent Core 2026.12.2 isolé, des états source simulés et un échange UDP sur la boucle locale, sans contacter les plafonniers.
