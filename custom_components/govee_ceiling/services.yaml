@@ -1,0 +1,39 @@
+start_synchronized:
+  fields:
+    entity_ids:
+      required: true
+      selector:
+        entity:
+          multiple: true
+          filter:
+            - domain: light
+              integration: govee_ceiling
+    effect:
+      required: true
+      selector:
+        select:
+          options:
+            - Anneau tricolore · panneau fixe
+            - Anneau tricolore · panneau animé
+start_palette_animation:
+  fields:
+    entity_ids:
+      required: true
+      selector:
+        entity:
+          multiple: true
+          filter:
+            - domain: light
+              integration: govee_ceiling
+    palette_hex:
+      required: true
+      selector:
+        text:
+          multiple: true
+    brightness:
+      required: false
+      selector:
+        number:
+          min: 1
+          max: 255
+          mode: slider

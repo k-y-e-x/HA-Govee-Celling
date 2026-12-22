@@ -1,0 +1,11 @@
+{
+  "config": {
+    "step": {"user": {"title": "Ajouter un plafonnier Govee H60A4", "description": "Associe la lampe Govee Lights Local à l’adresse LAN du même plafonnier. Aucun effet ne démarre à la configuration.", "data": {"name": "Nom", "host": "Adresse IPv4 privée", "backing": "Lampe Govee Lights Local"}}},
+    "error": {"name": "Saisis un nom.", "host": "Saisis une adresse IPv4 privée valide.", "backing": "Sélectionne un H60A4 de Govee Lights Local."},
+    "abort": {"already_configured": "Ce plafonnier est déjà configuré.", "already_in_progress": "Ce plafonnier est en cours de configuration.", "duplicate_host": "Cette adresse est déjà utilisée."}
+  },
+  "services": {
+    "start_synchronized": {"name": "Démarrer un effet synchronisé", "description": "Démarre le même effet sur au moins deux plafonniers à partir d’une horloge commune.", "fields": {"entity_ids": {"name": "Plafonniers"}, "effect": {"name": "Effet"}}},
+    "start_palette_animation": {"name": "Animer une palette sur l’anneau", "description": "Fait défiler une palette de 2 à 5 couleurs sur l’anneau; le panneau conserve sa couleur normale.", "fields": {"entity_ids": {"name": "Plafonniers"}, "palette_hex": {"name": "Couleurs hexadécimales"}, "brightness": {"name": "Luminosité"}}}
+  }
+}

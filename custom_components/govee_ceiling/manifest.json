@@ -1,0 +1,10 @@
+{
+  "domain": "govee_ceiling",
+  "name": "Govee Plafonniers",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": ["govee_light_local"],
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "version": "0.2.0"
+}
