@@ -4,6 +4,19 @@
     "error": {"name": "Saisis un nom.", "host": "Saisis une adresse IPv4 privée valide.", "backing": "Sélectionne un H60A4 de Govee Lights Local."},
     "abort": {"already_configured": "Ce plafonnier est déjà configuré.", "already_in_progress": "Ce plafonnier est en cours de configuration.", "duplicate_host": "Cette adresse est déjà utilisée."}
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Scènes natives Bluetooth",
+        "description": "Saisis le nom Bluetooth du même plafonnier, par exemple GVH60A4ABCD. Laisse le champ vide pour désactiver les scènes natives.",
+        "data": {"ble_name": "Nom Bluetooth du plafonnier"}
+      }
+    },
+    "error": {
+      "invalid_ble_name": "Saisis un nom Bluetooth H60A4 valide.",
+      "duplicate_ble_name": "Ce nom Bluetooth est déjà associé à un autre plafonnier."
+    }
+  },
   "services": {
     "start_synchronized": {"name": "Démarrer un effet synchronisé", "description": "Démarre le même effet sur au moins deux plafonniers à partir d’une horloge commune.", "fields": {"entity_ids": {"name": "Plafonniers"}, "effect": {"name": "Effet"}}},
     "start_palette_animation": {"name": "Animer une palette sur l’anneau", "description": "Fait défiler une palette de 2 à 5 couleurs sur l’anneau; le panneau conserve sa couleur normale.", "fields": {"entity_ids": {"name": "Plafonniers"}, "palette_hex": {"name": "Couleurs hexadécimales"}, "brightness": {"name": "Luminosité"}}}

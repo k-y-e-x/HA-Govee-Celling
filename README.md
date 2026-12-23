@@ -26,3 +26,24 @@ data:
 ```
 
 Les couleurs de cet exemple sont illustratives. Pour les évolutions prévues — palettes par segment de l’anneau et du panneau, puis configuration graphique — voir la [roadmap](PLAN.md). Les tests utilisent Core 2026.12.2 isolé, des états source simulés et un échange UDP sur la boucle locale, sans contacter les plafonniers.
+
+## Scènes natives en Bluetooth
+
+Dans **Paramètres → Appareils et services → Govee Plafonniers → Configurer**, indiquez le nom annoncé en Bluetooth par le H60A4 associé à l’entrée. Le nom a la forme `GVH60A4ABCD`. Home Assistant doit voir le plafonnier depuis un adaptateur Bluetooth ou un proxy Bluetooth qui accepte les connexions. Si Govee Home occupe la connexion, fermez l’application avant de lancer la scène.
+
+Les scènes du [catalogue H60A4 de Govee](https://app2.govee.com/appsku/v1/light-effect-libraries?sku=H60A4) sont fournies avec l’intégration. Elles apparaissent dans la liste des effets avec le préfixe **Govee ·**. Par exemple :
+
+```yaml
+action: light.turn_on
+target:
+  entity_id: light.salon_govee_plafonnier_salon
+data:
+  effect: "Govee · Rainbow"
+```
+
+Le plafonnier continue l’animation après la déconnexion BLE. Choisir une couleur, sélectionner **Off** dans la liste des effets ou éteindre la lampe permet de quitter la scène. L’effet affiché par HA est supposé, car l’état LAN ne signale pas la scène jouée. Les actions synchronisées existantes continuent de piloter les effets UDP.
+
+### Validation sur les plafonniers
+
+- **Rainbow** a été validée depuis le Mac sur un H60A4 annonçant le protocole BLE `(1, 1)`.
+- **Christmas** et **Christmas Bell** ont été validées depuis Home Assistant Core 2026.12.2, avec une scène différente sur chacun des deux H60A4. Le mini-PC hébergeant Home Assistant a joint les deux plafonniers directement en Bluetooth, sans proxy.
